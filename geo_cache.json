@@ -301,6 +301,7 @@
 66.04332,
 -17.34104
 ],
+"660 Mývatni": null,
 "691": [
 65.707,
 -14.92216
@@ -335,6 +336,10 @@
 -13.67556
 ],
 "750 Fáskrúðsfirði": null,
+"765 Djúpavogi": [
+64.65441,
+-14.28043
+],
 "780 Höfn í Hornafirði": [
 64.25326,
 -15.20804
@@ -464,6 +469,7 @@
 "Malarhöfða 2, 110 Reykjavík": null,
 "Malarhöfða 2a, 110 Reykjavík": null,
 "Miðási 2, 700 Egilsstaðir": null,
+"Mývatni": null,
 "Njarðarbraut 11, 260 Reykjanesbær": [
 63.97195,
 -22.53413
